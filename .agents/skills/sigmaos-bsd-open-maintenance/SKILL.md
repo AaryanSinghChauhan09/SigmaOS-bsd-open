@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-open-maintenance
-description: Maintain SigmaOS-bsd-open (system): SigmaOS BSD component - Rust implementation
+description: "Maintain SigmaOS-bsd-open (system): SigmaOS BSD component - Rust implementation"
 ---
 
 # SigmaOS-bsd-open Maintenance & Parity Skill
