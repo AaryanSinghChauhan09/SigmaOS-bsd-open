@@ -1,6 +1,6 @@
 # SigmaOS-bsd-open
 
-SigmaOS BSD component - Rust implementation
+BSD system persona for SigmaOS.
 
 ## Overview
 
